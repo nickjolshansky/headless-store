@@ -3,11 +3,11 @@
     <article
       v-for="p in products"
       :key="p.id"
-      class="group rounded-2xl border border-gray-200 bg-white overflow-hidden shadow transition-all duration-300 hover:shadow-lg hover:border-indigo-400 hover:scale-[1.025] focus-within:shadow-lg focus-within:border-indigo-400"
+      class="group rounded-2xl border border-gray-200 bg-gray-200 shadow-[0_6px_12px_rgba(0,0,0,0.15)] shadow-black overflow-hidden transition-all duration-300 hover:shadow-[0_6px_24px_6px_rgba(0,0,0,0.5)] hover:border-indigo-400 hover:scale-[1.025] focus-within:shadow-lg focus-within:border-indigo-400"
     >
       <NuxtLink
         :to="`/products/${p.slug}`"
-        class="block focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+        class="block"
       >
         <NuxtImg
           v-if="img(p)"
