@@ -1,6 +1,6 @@
-# Firehouse Guitars Headless Store
+# Headless Store
 
-This monorepo contains a headless e-commerce store built with a Nuxt frontend with Tailwind and Stripe and a Strapi CMS backend with SQLite.
+This monorepo contains a headless e-commerce store built with a Nuxt frontend with Tailwind and Stripe and a Strapi CMS backend with SQLite. It features 10 cat toy products created in Strapi and presented through a simple frontend that allows users to add them to a cart and checkout with Stripe in sandbox mode.
 
 ## Project Structure
 
@@ -28,20 +28,17 @@ apps/
 
 ### Local Development
 
-#### 1. Install dependencies
-```
-pnpm install
-```
-
-#### 2. Start Strapi CMS
+#### Start Strapi CMS
 ```
 cd apps/cms
+pnpm install
 pnpm develop
 ```
 
-#### 3. Start Nuxt.js Frontend
+#### Start Nuxt.js Frontend
 ```
 cd apps/web
+pnpm install
 pnpm dev
 ```
 
